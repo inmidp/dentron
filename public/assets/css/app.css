@@ -1,0 +1,6 @@
+:root { --bs-primary: #1f6f78; }
+body { background: #f4f7f8; }
+.navbar { background: #1f6f78 !important; }
+.card { border-radius: .75rem; }
+.table th { font-size: .85rem; text-transform: uppercase; color: #6c757d; }
+.content-section { min-height: calc(100vh - 120px); }
